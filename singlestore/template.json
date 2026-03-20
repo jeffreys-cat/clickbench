@@ -1,0 +1,11 @@
+{
+  "system": "SingleStore",
+  "proprietary": "yes",
+  "hardware": "cpu",
+  "tuned": "yes",
+  "tags": [
+    "MySQL compatible",
+    "column-oriented",
+    "lukewarm-cold-run"
+  ]
+}

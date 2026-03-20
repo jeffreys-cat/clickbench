@@ -1,0 +1,12 @@
+{
+  "system": "Polars (DataFrame)",
+  "proprietary": "no",
+  "hardware": "cpu",
+  "tuned": "no",
+  "tags": [
+    "column-oriented",
+    "dataframe",
+    "in-memory",
+    "lukewarm-cold-run"
+  ]
+}

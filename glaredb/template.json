@@ -1,0 +1,10 @@
+{
+  "system": "GlareDB (Parquet, single)",
+  "proprietary": "no",
+  "hardware": "cpu",
+  "tuned": "no",
+  "tags": [
+    "Rust",
+    "serverless"
+  ]
+}

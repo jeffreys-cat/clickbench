@@ -1,0 +1,11 @@
+{
+  "system": "Pinot",
+  "proprietary": "no",
+  "hardware": "cpu",
+  "tuned": "no",
+  "tags": [
+    "Java",
+    "column-oriented",
+    "lukewarm-cold-run"
+  ]
+}

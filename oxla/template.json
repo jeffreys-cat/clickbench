@@ -1,0 +1,10 @@
+{
+  "system": "Oxla",
+  "proprietary": "yes",
+  "hardware": "cpu",
+  "tuned": "no",
+  "tags": [
+    "C",
+    "lukewarm-cold-run"
+  ]
+}
